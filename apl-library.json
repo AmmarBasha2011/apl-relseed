@@ -1,20 +1,20 @@
 {
-  "name": "relseed",
-  "package": "relseed",
-  "version": "1.0.0",
-  "title": "مكتبة relseed — مكتبة relseed للغة APL للغة APL",
-  "description": "مكتبة relseed للغة APL. كلمات عربية للغة APL تلف حزمة relseed.",
-  "entry": "relseed_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "relseed"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "relseed"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-relseed"
+ "name": "relseed",
+ "package": "relseed",
+ "version": "1.0.0",
+ "title": "مكتبة relseed للغة APL",
+ "description": "مكتبة relseed للغة APL. كلمات عربية للغة APL تلف حزمة relseed.",
+ "entry": "relseed_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "relseed"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "relseed"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-relseed"
 }
