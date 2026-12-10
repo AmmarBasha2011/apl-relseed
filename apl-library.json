@@ -3,7 +3,7 @@
  "package": "relseed",
  "version": "1.0.0",
  "title": "مكتبة relseed للغة APL",
- "description": "مكتبة relseed للغة APL. كلمات عربية للغة APL تلف حزمة relseed.",
+ "description": "توليد بيانات اختبار اصطناعية مترابطة بأسماء عربية: المخطط والتحليل.",
  "entry": "relseed_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
